@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Prep - Master Your Speaking Skills</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #4361ee;
+            --secondary: #3f37c9;
+            --success: #4cc9f0;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fb;
+            color: #333;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .nav-link {
+            color: rgba(255,255,255,0.8) !important;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: white !important;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 4rem 0;
+            border-radius: 0 0 20px 20px;
+        }
+        
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-bottom: 1.5rem;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            transform: translateY(-2px);
+        }
+        
+        .recording-btn {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin: 0 auto;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .recording-btn.recording {
+            background: #ff4757;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255,71,87,0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255,71,87,0); }
+            100% { box-shadow: 0 0 0 0 rgba(255,71,87,0); }
+        }
+        
+        .score-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+        }
+        
+        .band-score {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        
+        .progress-bar-custom {
+            height: 10px;
+            border-radius: 5px;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .tip-card {
+            border-left: 4px solid var(--primary);
+        }
+        
+        .part-indicator {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .part-1 { background-color: #e3f2fd; color: #1976d2; }
+        .part-2 { background-color: #e8f5e9; color: #388e3c; }
+        .part-3 { background-color: #f3e5f5; color: #7b1fa2; }
+        
+        .audio-player {
+            background: var(--light-gray);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .tab-content {
+            padding: 30px 0;
+        }
+        
+        .chart-container {
+            height: 300px;
+            margin: 20px 0;
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fas fa-microphone-alt me-2"></i>
+                <span class="fw-bold">IELTS Speaking Prep</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-tab="home">
+                            <i class="fas fa-home me-1"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-tab="practice">
+                            <i class="fas fa-book-open me-1"></i> Practice
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-tab="progress">
+                            <i class="fas fa-chart-line me-1"></i> Progress
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-tab="tips">
+                            <i class="fas fa-lightbulb me-1"></i> Tips
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-tab="profile">
+                            <i class="fas fa-user me-1"></i> Profile
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login to Your Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <small>Don't have an account? <a href="#" data-bs-toggle="modal" data-bs-target="#signupModal">Sign up</a></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Create New Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="signupForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="signupName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="signupEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" id="signupPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Home Tab -->
+        <div id="home" class="tab-content">
+            <div class="hero-section text-center mb-5">
+                <div class="container">
+                    <h1 class="display-4 fw-bold mb-3">Master IELTS Speaking with AI</h1>
+                    <p class="lead mb-4">Practice with real IELTS questions, get instant AI feedback, and track your progress</p>
+                    <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="fas fa-user me-2"></i>Get Started
+                    </button>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mx-auto">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h5 class="card-title">Practice Tests</h5>
+                            <p class="card-text">Full IELTS speaking tests with Part 1, 2, and 3 questions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mx-auto">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h5 class="card-title">AI Scoring</h5>
+                            <p class="card-text">Get detailed band scores and feedback based on official IELTS criteria</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mx-auto">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h5 class="card-title">Progress Tracking</h5>
+                            <p class="card-text">Monitor your improvement with detailed analytics and history</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Practice Tab -->
+        <div id="practice" class="tab-content hidden">
+            <h2 class="section-title">Speaking Practice</h2>
+            
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5>Select Practice Part</h5>
+                                <div>
+                                    <button class="btn btn-outline-primary btn-sm me-2" onclick="setPracticePart(1)">Part 1</button>
+                                    <button class="btn btn-outline-success btn-sm me-2" onclick="setPracticePart(2)">Part 2</button>
+                                    <button class="btn btn-outline-purple btn-sm" onclick="setPracticePart(3)">Part 3</button>
+                                </div>
+                            </div>
+                            
+                            <div id="questionContainer" class="mb-4">
+                                <div class="part-indicator part-1" id="partIndicator">Part 1: Introduction</div>
+                                <div class="alert alert-info">
+                                    <h6>Question:</h6>
+                                    <p id="currentQuestion">What's your full name?</p>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mb-4">
+                                <button id="recordBtn" class="recording-btn btn btn-danger" onclick="toggleRecording()">
+                                    <i class="fas fa-microphone"></i>
+                                </button>
+                                <p class="mt-2" id="recordingStatus">Click to start recording</p>
+                            </div>
+                            
+                            <div id="audioPlayer" class="audio-player hidden">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <i class="fas fa-play-circle me-2"></i>
+                                        <span>Recorded Answer</span>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-sm btn-outline-primary me-2" onclick="playRecording()">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-outline-secondary" onclick="submitAnswer()">
+                                            <i class="fas fa-paper-plane"></i> Submit
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="resultsSection" class="card hidden">
+                <div class="card-body">
+                    <h5 class="card-title">Your Results</h5>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="score-card text-center p-4">
+                                <h6>Overall Band</h6>
+                                <div class="band-score" id="overallScore">6.5</div>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6>Fluency & Coherence</h6>
+                                            <div class="d-flex align-items-center">
+                                                <span class="fw-bold me-2" id="fluencyScore">6.0</span>
+                                                <div class="progress flex-grow-1">
+                                                    <div class="progress-bar progress-bar-custom bg-info" role="progressbar" style="width: 60%"></div>
+                                                </div>
+                                            </div>
+                                            <p class="small text-muted mt-2" id="fluencyComment">Some hesitation, but ideas connected.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6>Vocabulary</h6>
+                                            <div class="d-flex align-items-center">
+                                                <span class="fw-bold me-2" id="vocabularyScore">7.0</span>
+                                                <div class="progress flex-grow-1">
+                                                    <div class="progress-bar progress-bar-custom bg-success" role="progressbar" style="width: 70%"></div>
+                                                </div>
+                                            </div>
+                                            <p class="small text-muted mt-2" id="vocabularyComment">Good range, a few errors.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6>Grammar</h6>
+                                            <div class="d-flex align-items-center">
+                                                <span class="fw-bold me-2" id="grammarScore">6.5</span>
+                                                <div class="progress flex-grow-1">
+                                                    <div class="progress-bar progress-bar-custom bg-warning" role="progressbar" style="width: 65%"></div>
+                                                </div>
+                                            </div>
+                                            <p class="small text-muted mt-2" id="grammarComment">Some mistakes in complex sentences.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6>Pronunciation</h6>
+                                            <div class="d-flex align-items-center">
+                                                <span class="fw-bold me-2" id="pronunciationScore">6.5</span>
+                                                <div class="progress flex-grow-1">
+                                                    <div class="progress-bar progress-bar-custom bg-danger" role="progressbar" style="width: 65%"></div>
+                                                </div>
+                                            </div>
+                                            <p class="small text-muted mt-2" id="pronunciationComment">Understandable but with small errors.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="alert alert-primary mt-3">
+                        <h6><i class="fas fa-lightbulb me-2"></i>Tip</h6>
+                        <p id="improvementTip">Try linking ideas with phrases like "on the other hand" or "in addition to that."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Tab -->
+        <div id="progress" class="tab-content hidden">
+            <h2 class="section-title">Your Progress</h2>
+            
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Score History</h5>
+                            <div class="chart-container">
+                                <canvas id="progressChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Statistics</h5>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Total Practices:</span>
+                                <span class="fw-bold" id="totalPractices">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Average Band:</span>
+                                <span class="fw-bold" id="averageBand">0.0</span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span>Highest Band:</span>
+                                <span class="fw-bold" id="highestBand">0.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mt-4">
+                <div class="card-body">
+                    <h5>Recent Scores</h5>
+                    <div id="scoresList">
+                        <div class="text-center py-5">
+                            <i class="fas fa-chart-bar fa-3x text-muted mb-3"></i>
+                            <p>No practice history yet. Start practicing to see your progress!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Tab -->
+        <div id="tips" class="tab-content hidden">
+            <h2 class="section-title">Speaking Tips</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card tip-card">
+                        <div class="card-body">
+                            <h5><i class="fas fa-comments me-2 text-primary"></i>Fluency & Coherence</h5>
+                            <ul class="mt-3">
+                                <li>Use linking words like "however," "moreover," and "in addition"</li>
+                                <li>Don't worry about small pauses - they're natural</li>
+                                <li>Speak at a natural pace, not too fast</li>
+                                <li>Organize your thoughts before speaking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card tip-card">
+                        <div class="card-body">
+                            <h5><i class="fas fa-book me-2 text-success"></i>Vocabulary</h5>
+                            <ul class="mt-3">
+                                <li>Use less common vocabulary appropriately</li>
+                                <li>Avoid repeating the same words</li>
+                                <li>Use collocations naturally (e.g., "make a decision")</li>
+                                <li>Show flexibility in word choice</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card tip-card">
+                        <div class="card-body">
+                            <h5><i class="fas fa-graduation-cap me-2 text-warning"></i>Grammar</h5>
+                            <ul class="mt-3">
+                                <li>Use a range of sentence structures</li>
+                                <li>Include complex sentences appropriately</li>
+                                <li>Focus on accuracy over complexity</li>
+                                <li>Practice different tenses naturally</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card tip-card">
+                        <div class="card-body">
+                            <h5><i class="fas fa-volume-up me-2 text-danger"></i>Pronunciation</h5>
+                            <ul class="mt-3">
+                                <li>Focus on clear vowel sounds</li>
+                                <li>Practice word stress patterns</li>
+                                <li>Work on sentence rhythm and intonation</li>
+                                <li>Record yourself to identify areas for improvement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mt-4">
+                <div class="card-body">
+                    <h5><i class="fas fa-star me-2 text-warning"></i>Sample Model Answers</h5>
+                    <div class="accordion" id="modelAnswers">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answer1">
+                                    Part 2: Describe a memorable journey
+                                </button>
+                            </h2>
+                            <div id="answer1" class="accordion-collapse collapse show">
+                                <div class="accordion-body">
+                                    <p>I'd like to talk about a trip I took to Kyoto, Japan last spring. It was truly unforgettable because of the beautiful cherry blossoms and the rich cultural experiences.</p>
+                                    <p>I went there with my university friends for a week-long spring break. We stayed in a traditional ryokan near the famous Arashiyama Bamboo Grove. What made this journey so memorable was not just the stunning scenery, but also the people we met and the cultural immersion we experienced.</p>
+                                    <p>We participated in a traditional tea ceremony, visited ancient temples, and even tried on kimonos. The highlight was hiking up to the top of Fushimi Inari Shrine with its thousands of red torii gates. The combination of natural beauty, cultural richness, and the joy of exploring with friends made this journey truly special.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2">
+                                    Part 3: How do travel experiences affect people?
+                                </button>
+                            </h2>
+                            <div id="answer2" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <p>Travel experiences can profoundly impact people in several ways. First and foremost, they broaden one's perspective by exposing individuals to different cultures, traditions, and ways of life. This exposure helps break down stereotypes and fosters greater understanding and tolerance.</p>
+                                    <p>Additionally, travel builds confidence and independence. Navigating unfamiliar environments, communicating in different languages, and solving problems on the go all contribute to personal growth. People often return from trips feeling more self-assured and adaptable.</p>
+                                    <p>From an educational standpoint, travel provides experiential learning that textbooks cannot offer. Visiting historical sites, experiencing different cuisines, and interacting with locals creates lasting memories and deeper understanding of global issues.</p>
+                                    <p>Finally, travel often leads to personal reflection and can even influence career choices or life decisions. Many people discover new passions or gain clarity about their values and goals through their travel experiences.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Tab -->
+        <div id="profile" class="tab-content hidden">
+            <h2 class="section-title">Your Profile</h2>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-user-circle fa-5x text-primary"></i>
+                            </div>
+                            <h5 id="userName">John Doe</h5>
+                            <p id="userEmail" class="text-muted">john.doe@example.com</p>
+                            <button class="btn btn-outline-danger btn-sm" onclick="logout()">
+                                <i class="fas fa-sign-out-alt me-1"></i>Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Account Information</h5>
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="profileName" value="John Doe">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" id="profileEmail" value="john.doe@example.com">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Target Band Score</label>
+                                <select class="form-select" id="targetBand">
+                                    <option>6.0</option>
+                                    <option selected>6.5</option>
+                                    <option>7.0</option>
+                                    <option>7.5</option>
+                                    <option>8.0</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-primary" onclick="updateProfile()">Update Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>IELTS Speaking Prep</h5>
+                    <p>Master your IELTS speaking skills with our AI-powered platform. Practice, get feedback, and improve your band score.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Home</a></li>
+                        <li><a href="#" class="text-white">Practice</a></li>
+                        <li><a href="#" class="text-white">Progress</a></li>
+                        <li><a href="#" class="text-white">Tips</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Contact</h6>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-envelope me-2"></i> support@ieltsspeakingprep.com</li>
+                        <li><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2023 IELTS Speaking Prep. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Global variables
+        let currentTab = 'home';
+        let isRecording = false;
+        let mediaRecorder;
+        let audioChunks = [];
+        let recordedBlob;
+        let practicePart = 1;
+        let currentUser = null;
+        let userScores = [];
+
+        // IELTS questions database
+        const ieltsQuestions = {
+            part1: [
+                "What's your full name?",
+                "Where are you from?",
+                "Do you work or study?",
+                "What do you like about your hometown?",
+                "What's your favorite season?",
+                "Do you prefer reading books or watching movies?"
+            ],
+            part2: [
+                "Describe a memorable journey you have taken. You should say: where you went, when you went there, who you went with, and explain why it was memorable.",
+                "Describe a skill you would like to learn. You should say: what the skill is, why you want to learn it, how you would learn it, and explain how this skill would be useful to you.",
+                "Describe a person who has influenced you. You should say: who this person is, how you know them, what they have done, and explain how they have influenced you."
+            ],
+            part3: [
+                "How do you think travel affects people's perspectives?",
+                "What are the benefits of learning new skills throughout life?",
+                "Do you think technology has made it easier or harder to learn new things?",
+                "How important is it for people to have role models?",
+                "What qualities make someone a good influence on others?"
+            ]
+        };
+
+        // Mock user data
+        const mockUsers = [
+            { id: 1, name: "John Doe", email: "john@example.com", password: "password123", targetBand: "6.5" },
+            { id: 2, name: "Jane Smith", email: "jane@example.com", password: "password123", targetBand: "7.0" }
+        ];
+
+        // Mock scores data
+        const mockScores = [
+            {
+                id: 1,
+                date: "2023-06-15",
+                part: 1,
+                question: "What's your full name?",
+                scores: { fluency: 6.0, vocabulary: 6.5, grammar: 6.0, pronunciation: 6.5 },
+                overall: 6.25,
+                feedback: "Good start! Try to elaborate more on your answers.",
+                recording: null
+            },
+            {
+                id: 2,
+                date: "2023-06-16",
+                part: 2,
+                question: "Describe a memorable journey...",
+                scores: { fluency: 6.5, vocabulary: 7.0, grammar: 6.5, pronunciation: 6.0 },
+                overall: 6.5,
+                feedback: "Great vocabulary range. Work on pronunciation clarity.",
+                recording: null
+            }
+        ];
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            setupEventListeners();
+            showTab('home');
+            loadUserScores();
+        });
+
+        // Set up event listeners
+        function setupEventListeners() {
+            // Tab navigation
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const tab = this.getAttribute('data-tab');
+                    showTab(tab);
+                });
+            });
+
+            // Form submissions
+            document.getElementById('loginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                login();
+            });
+
+            document.getElementById('signupForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                signup();
+            });
+
+            // Initialize with a random question
+            generateRandomQuestion();
+        }
+
+        // Tab navigation
+        function showTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.add('hidden');
+            });
+
+            // Show selected tab
+            document.getElementById(tabName).classList.remove('hidden');
+
+            // Update active nav link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+
+            currentTab = tabName;
+
+            // Special initialization for certain tabs
+            if (tabName === 'progress') {
+                renderProgressTab();
+            } else if (tabName === 'profile' && currentUser) {
+                updateProfileTab();
+            }
+        }
+
+        // Authentication functions
+        function login() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+
+            const user = mockUsers.find(u => u.email === email && u.password === password);
+            if (user) {
+                currentUser = user;
+                document.getElementById('userName').textContent = user.name;
+                document.getElementById('userEmail').textContent = user.email;
+                document.getElementById('profileName').value = user.name;
+                document.getElementById('profileEmail').value = user.email;
+                document.getElementById('targetBand').value = user.targetBand || "6.5";
+                
+                bootstrap.Modal.getInstance(document.getElementById('loginModal')).hide();
+                showTab('practice');
+            } else {
+                alert('Invalid email or password');
+            }
+        }
+
+        function signup() {
+            const name = document.getElementById('signupName').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+
+            // In a real app, you would send this to a server
+            const newUser = {
+                id: mockUsers.length + 1,
+                name: name,
+                email: email,
+                password: password,
+                targetBand: "6.5"
+            };
+
+            mockUsers.push(newUser);
+            currentUser = newUser;
+            document.getElementById('userName').textContent = newUser.name;
+            document.getElementById('userEmail').textContent = newUser.email;
+            
+            bootstrap.Modal.getInstance(document.getElementById('signupModal')).hide();
+            showTab('practice');
+        }
+
+        function logout() {
+            currentUser = null;
+            showTab('home');
+        }
+
+        function updateProfile() {
+            if (currentUser) {
+                currentUser.name = document.getElementById('profileName').value;
+                currentUser.email = document.getElementById('profileEmail').value;
+                currentUser.targetBand = document.getElementById('targetBand').value;
+                document.getElementById('userName').textContent = currentUser.name;
+                document.getElementById('userEmail').textContent = currentUser.email;
+                alert('Profile updated successfully!');
+            }
+        }
+
+        function updateProfileTab() {
+            if (currentUser) {
+                document.getElementById('profileName').value = currentUser.name;
+                document.getElementById('profileEmail').value = currentUser.email;
+                document.getElementById('targetBand').value = currentUser.targetBand || "6.5";
+            }
+        }
+
+        // Practice functions
+        function setPracticePart(part) {
+            practicePart = part;
+            const indicators = document.querySelectorAll('.part-indicator');
+            indicators.forEach(indicator => indicator.className = 'part-indicator');
+            
+            if (part === 1) {
+                document.getElementById('partIndicator').className = 'part-indicator part-1';
+                document.getElementById('partIndicator').textContent = 'Part 1: Introduction';
+            } else if (part === 2) {
+                document.getElementById('partIndicator').className = 'part-indicator part-2';
+                document.getElementById('partIndicator').textContent = 'Part 2: Long Turn';
+            } else {
+                document.getElementById('partIndicator').className = 'part-indicator part-3';
+                document.getElementById('partIndicator').textContent = 'Part 3: Discussion';
+            }
+            
+            generateRandomQuestion();
+        }
+
+        function generateRandomQuestion() {
+            const questions = ieltsQuestions[`part${practicePart}`];
+            const randomIndex = Math.floor(Math.random() * questions.length);
+            document.getElementById('currentQuestion').textContent = questions[randomIndex];
+        }
+
+        function toggleRecording() {
+            if (!isRecording) {
+                startRecording();
+            } else {
+                stopRecording();
+            }
+        }
+
+        function startRecording() {
+            if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                navigator.mediaDevices.getUserMedia({ audio: true })
+                    .then(stream => {
+                        mediaRecorder = new MediaRecorder(stream);
+                        audioChunks = [];
+                        
+                        mediaRecorder.ondataavailable = event => {
+                            audioChunks.push(event.data);
+                        };
+                        
+                        mediaRecorder.onstop = () => {
+                            recordedBlob = new Blob(audioChunks, { type: 'audio/webm' });
+                            document.getElementById('audioPlayer').classList.remove('hidden');
+                        };
+                        
+                        mediaRecorder.start();
+                        isRecording = true;
+                        document.getElementById('recordBtn').classList.add('recording');
+                        document.getElementById('recordingStatus').textContent = 'Recording... Click to stop';
+                    })
+                    .catch(err => {
+                        console.error('Error accessing microphone:', err);
+                        alert('Could not access microphone. Please check your permissions.');
+                    });
+            } else {
+                alert('Your browser does not support audio recording.');
+            }
+        }
+
+        function stopRecording() {
+            if (mediaRecorder && isRecording) {
+                mediaRecorder.stop();
+                mediaRecorder.stream.getTracks().forEach(track => track.stop());
+                isRecording = false;
+                document.getElementById('recordBtn').classList.remove('recording');
+                document.getElementById('recordingStatus').textContent = 'Recording saved. Click play to listen.';
+            }
+        }
+
+        function playRecording() {
+            if (recordedBlob) {
+                const audioUrl = URL.createObjectURL(recordedBlob);
+                const audio = new Audio(audioUrl);
+                audio.play();
+            }
+        }
+
+        function submitAnswer() {
+            // Mock AI scoring
+            const scores = {
+                fluency: (Math.random() * 3 + 5).toFixed(1),
+                vocabulary: (Math.random() * 3 + 5).toFixed(1),
+                grammar: (Math.random() * 3 + 5).toFixed(1),
+                pronunciation: (Math.random() * 3 + 5).toFixed(1)
+            };
+            
+            const overall = (
+                (parseFloat(scores.fluency) + 
+                 parseFloat(scores.vocabulary) + 
+                 parseFloat(scores.grammar) + 
+                 parseFloat(scores.pronunciation)) / 4
+            ).toFixed(1);
+            
+            // Mock comments
+            const comments = {
+                fluency: "Some hesitation, but ideas connected.",
+                vocabulary: "Good range, a few errors.",
+                grammar: "Some mistakes in complex sentences.",
+                pronunciation: "Understandable but with small errors."
+            };
+            
+            const tips = [
+                "Try linking ideas with phrases like 'on the other hand' or 'in addition to that.'",
+                "Consider using more sophisticated vocabulary to express your ideas.",
+                "Practice forming complex sentences to improve your grammar range.",
+                "Work on your pronunciation by recording yourself and comparing to native speakers."
+            ];
+            
+            // Update UI with results
+            document.getElementById('overallScore').textContent = overall;
+            document.getElementById('fluencyScore').textContent = scores.fluency;
+            document.getElementById('vocabularyScore').textContent = scores.vocabulary;
+            document.getElementById('grammarScore').textContent = scores.grammar;
+            document.getElementById('pronunciationScore').textContent = scores.pronunciation;
+            
+            document.getElementById('fluencyComment').textContent = comments.fluency;
+            document.getElementById('vocabularyComment').textContent = comments.vocabulary;
+            document.getElementById('grammarComment').textContent = comments.grammar;
+            document.getElementById('pronunciationComment').textContent = comments.pronunciation;
+            
+            document.getElementById('improvementTip').textContent = tips[Math.floor(Math.random() * tips.length)];
+            
+            // Show results section
+            document.getElementById('resultsSection').classList.remove('hidden');
+            
+            // Save score
+            saveScore({
+                date: new Date().toISOString().split('T')[0],
+                part: practicePart,
+                question: document.getElementById('currentQuestion').textContent,
+                scores: scores,
+                overall: parseFloat(overall),
+                feedback: tips[0],
+                recording: recordedBlob
+            });
+        }
+
+        // Progress tracking
+        function loadUserScores() {
+            userScores = [...mockScores]; // In a real app, this would come from a server
+            updateProgressStats();
+        }
+
+        function saveScore(score) {
+            score.id = userScores.length + 1;
+            userScores.unshift(score);
+            updateProgressStats();
+        }
+
+        function updateProgressStats() {
+            if (userScores.length > 0) {
+                document.getElementById('totalPractices').textContent = userScores.length;
+                
+                const average = userScores.reduce((sum, score) => sum + score.overall, 0) / userScores.length;
+                document.getElementById('averageBand').textContent = average.toFixed(1);
+                
+                const highest = Math.max(...userScores.map(score => score.overall));
+                document.getElementById('highestBand').textContent = highest.toFixed(1);
+            }
+        }
+
+        function renderProgressTab() {
+            if (userScores.length === 0) {
+                document.getElementById('scoresList').innerHTML = `
+                    <div class="text-center py-5">
+                        <i class="fas fa-chart-bar fa-3x text-muted mb-3"></i>
+                        <p>No practice history yet. Start practicing to see your progress!</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            // Render scores list
+            let scoresHTML = '';
+            userScores.slice(0, 5).forEach(score => {
+                scoresHTML += `
+                    <div class="border-bottom pb-3 mb-3">
+                        <div class="d-flex justify-content-between">
+                            <h6>Part ${score.part} - ${score.date}</h6>
+                            <span class="badge bg-primary">Band ${score.overall}</span>
+                        </div>
+                        <p class="small text-muted mb-2">${score.question.substring(0, 60)}...</p>
+                        <div class="small">
+                            <span class="me-3">Fluency: ${score.scores.fluency}</span>
+                            <span class="me-3">Vocabulary: ${score.scores.vocabulary}</span>
+                            <span class="me-3">Grammar: ${score.scores.grammar}</span>
+                            <span>Pronunciation: ${score.scores.pronunciation}</span>
+                        </div>
+                    </div>
+                `;
+            });
+            document.getElementById('scoresList').innerHTML = scoresHTML;
+            
+            // Render chart
+            renderProgressChart();
+        }
+
+        function renderProgressChart() {
+            const ctx = document.getElementById('progressChart').getContext('2d');
+            
+            // Prepare data for chart
+            const recentScores = userScores.slice(0, 10).reverse();
+            const dates = recentScores.map(score => score.date);
+            const overallScores = recentScores.map(score => score.overall);
+            
+            // Destroy existing chart if it exists
+            if (window.progressChart) {
+                window.progressChart.destroy();
+            }
+            
+            // Create new chart
+            window.progressChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: dates,
+                    datasets: [{
+                        label: 'Overall Band Score',
+                        data: overallScores,
+                        borderColor: '#4361ee',
+                        backgroundColor: 'rgba(67, 97, 238, 0.1)',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#4361ee',
+                        fill: true,
+                        tension: 0.3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            min: 0,
+                            max: 9,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
